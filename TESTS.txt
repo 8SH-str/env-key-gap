@@ -1,0 +1,16 @@
+2027-01-01 | Linux | Python 3.12.16 | python -B -m unittest discover -s tests -v
+test_alias_stub (test_cli.Tests.test_alias_stub) ... ok
+test_clean (test_cli.Tests.test_clean) ... ok
+test_demo (test_cli.Tests.test_demo) ... ok
+test_dynamic_duplicate (test_cli.Tests.test_dynamic_duplicate) ... ok
+test_empty_template (test_cli.Tests.test_empty_template) ... ok
+test_exclusions (test_cli.Tests.test_exclusions) ... ok
+test_invalid_source (test_cli.Tests.test_invalid_source) ... ok
+test_invalid_template (test_cli.Tests.test_invalid_template) ... ok
+test_no_source (test_cli.Tests.test_no_source) ... ok
+test_no_template (test_cli.Tests.test_no_template) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.433s
+
+OK
